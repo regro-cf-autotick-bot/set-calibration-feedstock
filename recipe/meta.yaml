@@ -1,13 +1,13 @@
 {% set name = "set-calibration" %}
-{% set version = "0.0.1" %}
+{% set version = "0.1.2" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.io/packages/source/{{ name[0] }}/{{ name }}/set-calibration-{{ version }}.tar.gz
-  sha256: 7b36e4aad0248e0fdcc00c1e550f8b3c1b6688d7816781c7b5ef43a1c513f7eb
+  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: cb85b3c32738a144e7c802845243ab0802a582553c22a482ee328adbc2d26119
 
 build:
   noarch: python
